@@ -1,0 +1,64 @@
+ 
+ body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.4;
+  padding: 10px;
+  color: white;
+  background-image:  
+    radial-gradient(circle at 20% 30%, #3498db 60%, transparent 50%), 
+    radial-gradient(circle at 80% 20%, rgb(252, 252, 255) 30%, transparent 20%),     
+    radial-gradient(circle at 90% 90%, rgb(100, 100, 100) 30%, transparent 80%);
+}
+
+  footer {
+    margin-top: 50px;
+    text-align: center;
+    color: rgb(255, 252, 252);
+  }
+  
+  form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color:rgba(37, 131, 150, 0.331);
+    border-radius: 20px;
+  }
+  
+  .input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  input[type="submit"] {
+    width: 100%;
+    background-color: #012846;
+    color: #ebf2d0;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+  }
+  
+  input[type="submit"]:hover {
+    background-color:  rgb(229,211,163);
+  }
+  a{
+    color: rgb(255, 255, 255);
+  }
+  a:hover{
+    color:#ebf2d0 ;
+  }
+  ::selection{
+    background:beige;
+    color:#290c04;
+}
